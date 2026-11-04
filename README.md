@@ -1,4 +1,4 @@
-# Battery Life Lab
+# Battery Life Lab — LFP 셀 수명 조기 예측
 
 [![tests](https://github.com/ChoJiwon00/battery-life-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/ChoJiwon00/battery-life-lab/actions/workflows/tests.yml)
 
@@ -8,7 +8,16 @@
 기준 논문(Severson 외, *Nature Energy* 2019)을 직접 구현해, 단순 모델(논문의 variance 모델) 결과(테스트 138 · 2차 테스트 196사이클)를 **사이클 단위까지 재현**했어요.
 그 위에 "셀이 적었다면?", "며칠이면 되나?", "불량 셀을 일찍 골라낼 수 있나?" 같은 질문을 데이터로 실험했어요.
 
+- **수명 예측 재현**: 초반 100사이클 데이터로 수명을 맞히는 논문의 단순 모델을 다시 만들었어요. 예측 오차(RMSE, 예측이 실제 수명에서 대략 몇 사이클 빗나갔는지)가 논문과 사이클 단위까지 같아요. [데이터 크기 실험](docs/data_size.md)
+- **PyBaMM 리튬인산철(LFP) 양극 시뮬레이션 d·e·f**: 극판 밀도(d)와 입자 크기 섞기(e)를 계산하고, 큰 입자가 고율에서 손해를 보는 까닭을 나눠 보니 이 모델에서는 거의 모두 입자 안 확산 거리 때문이었어요(f). 보정하지 않은 모델의 경향이에요. [d](simulations/pybamm/README.md#d-고밀도-lfp-양극-극판을-눌러-밀도를-올리면-출력은) · [e](simulations/pybamm/README.md#e-큰-입자와-작은-입자를-섞으면-고율-성능은) · [f](simulations/pybamm/README.md#f-큰-입자의-손해는-반응-겉넓이-때문일까-확산-거리-때문일까)
+- **공부 노트**: 궁금했던 기술 질문을 AI와 이야기하며 특허·논문으로 확인한 기록이에요. [study/](study/README.md)
+
+**바로 가기:** [데이터 품질 리포트](docs/data_quality.md) · [시뮬레이션 기록](simulations/pybamm/README.md) · [공부 노트](study/README.md)
+· [시행착오 기록](docs/troubleshooting.md) · Patent Radar [공개 사이트](https://chojiwon00.github.io/patent-radar/) · [저장소](https://github.com/ChoJiwon00/patent-radar)
+
 ![124개 셀의 방전 용량 변화](docs/figures/capacity_fade.png)
+
+같은 모델의 셀을 같은 30°C에서 시험했지만 급속충전 조건이 셀마다 달랐고, 수명은 148–2,237사이클로 갈렸어요. 처음 100사이클 동안은 용량이 거의 그대로였어요(2 → 100사이클 변화 중앙값 +0.22%, [품질 리포트](docs/data_quality.md)).
 
 ## LFP 소재 관점으로 보면
 
