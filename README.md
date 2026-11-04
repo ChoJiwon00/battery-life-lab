@@ -13,7 +13,7 @@
 - **공부 노트**: 궁금했던 기술 질문을 AI와 이야기하며 특허·논문으로 확인한 기록이에요. [study/](study/README.md)
 
 **바로 가기:** [데이터 품질 리포트](docs/data_quality.md) · [시뮬레이션 기록](simulations/pybamm/README.md) · [공부 노트](study/README.md)
-· [시행착오 기록](docs/troubleshooting.md) · Patent Radar [공개 사이트](https://chojiwon00.github.io/patent-radar/) · [저장소](https://github.com/ChoJiwon00/patent-radar)
+· [시행착오 기록](docs/troubleshooting.md) · Patent Radar [공개 사이트](https://chojiwon00.github.io/patent-radar/) · [저장소](https://github.com/ChoJiwon00/patent-radar) · [포트폴리오 홈](https://chojiwon00.github.io/)
 
 ![124개 셀의 방전 용량 변화](docs/figures/capacity_fade.png)
 
