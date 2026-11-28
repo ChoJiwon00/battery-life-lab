@@ -59,7 +59,7 @@
 
 | 문서 | 내용 |
 |---|---|
-| [📘 배경 지식](docs/background.md) | 배터리 기본, 열화 메커니즘, 논문 요약, 면접 문답 |
+| [📘 배경 지식](docs/background.md) | 배터리 기본, 열화 메커니즘, 논문 요약, 자주 묻는 질문 |
 | [📊 데이터 품질 리포트](docs/data_quality.md) | 논문 비교, 점검 항목별 결과, 이상이 몰린 구간 ↔ 공식 노트 (자동 생성) |
 | [📇 데이터 카드](docs/dataset_card.md) | 파일·열·단위, 셀 고르기 규칙, 알고 써야 할 점 |
 | [🔬 데이터 크기 실험](docs/data_size.md) | 셀이 70·35·10개뿐이었다면? (자동 생성) |
@@ -151,3 +151,8 @@ battery-life-lab/
 K. A. Severson, P. M. Attia et al., "Data-driven prediction of battery cycle life before capacity degradation",
 *Nature Energy* 4, 383–391 (2019). https://www.nature.com/articles/s41560-019-0356-8
 관련 연구 전체 목록은 [docs/related_work.md](docs/related_work.md)에 있어요.
+
+## 라이선스
+
+코드와 이 저장소에서 쓴 글은 [MIT 라이선스](LICENSE)를 따라요. 셀 데이터는 저장소에 넣지 않으며,
+원래 출처(Toyota Research Institute)의 CC BY 4.0을 따라요.
